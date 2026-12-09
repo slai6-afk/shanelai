@@ -15,7 +15,13 @@
 }
 
 .ordinary-case-study .case-hero-header-block {
+  padding-top: 16px;
   padding-bottom: 48px;
+}
+
+.ordinary-toc {
+  position: sticky;
+  top: 100px;
 }
 
 .ordinary-case-study article section {

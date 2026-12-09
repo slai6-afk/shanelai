@@ -26,7 +26,7 @@ export function TheOrdinaryCaseStudy() {
       <main>
         <CaseStudyHero
           title="The $11.50 Landing Page"
-          description="How I traced a dark-spots search through The Ordinary’s site and brought an existing skincare routine to the page where shoppers land."
+          description="How I traced a dark-spots search through The Ordinary’s site and proposed bringing an existing skincare routine to the page where shoppers land."
           mediaType="image"
           mediaSrc={alphaArbutin}
           mediaAlt="The Ordinary Alpha Arbutin 2% + HA, 30 mL dropper bottle"
@@ -42,7 +42,7 @@ export function TheOrdinaryCaseStudy() {
         <div className="px-4 pb-32 sm:px-6 md:px-12 lg:px-16">
           <div className="mx-auto grid max-w-[1600px] grid-cols-1 gap-12 lg:grid-cols-[280px_1fr]">
             <aside className="hidden lg:block">
-              <div className="sticky top-[100px]">
+              <div className="ordinary-toc">
                 <StickyTOC items={tocItems} isFixed />
               </div>
             </aside>
