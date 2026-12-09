@@ -23,6 +23,8 @@ const NeoCaseStudy = lazy(() => import('./pages/case-studies/NeoCaseStudy').then
 const PennyCaseStudy = lazy(() => import('./pages/case-studies/PennyCaseStudy').then(m => ({ default: m.PennyCaseStudy })));
 const RichmondLibraryCaseStudy = lazy(() => import('./pages/case-studies/RichmondLibraryCaseStudy').then(m => ({ default: m.RichmondLibraryCaseStudy })));
 
+const TheOrdinaryCaseStudy = lazy(() => import('./pages/case-studies/TheOrdinaryCaseStudy').then(m => ({ default: m.TheOrdinaryCaseStudy })));
+
 // Loading component for Suspense fallback
 /** Wrap pages that share marketing typography (not case studies). See `.ds-marketing-shell` in globals.css. */
 function MarketingPageShell({ children }: { children: React.ReactNode }) {
@@ -87,6 +89,7 @@ function AnimatedRoutes() {
         <Route path="/case-study/neo" element={<PageWrapper><NeoCaseStudy /></PageWrapper>} />
         <Route path="/case-study/penny" element={<PageWrapper><PennyCaseStudy /></PageWrapper>} />
         <Route path="/case-study/richmond-library" element={<PageWrapper><RichmondLibraryCaseStudy /></PageWrapper>} />
+        <Route path="/case-study/the-ordinary" element={<PageWrapper><TheOrdinaryCaseStudy /></PageWrapper>} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </AnimatePresence>

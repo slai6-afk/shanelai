@@ -8,6 +8,7 @@ import nycTourismCover from '../assets/Gemini_Generated_Image_2e1a482e1a482e1a 1
 import temuCover from '../assets/cover.png';
 import pennyCover from '../assets/penny_hero.png';
 import richmondCover from '../assets/richmond_overview.png';
+import ordinaryCover from '../assets/the-ordinary/alpha-arbutin.jpg';
 
 export function ProjectsPage() {
   const projects = [
@@ -79,6 +80,17 @@ export function ProjectsPage() {
       type: 'design' as const,
       link: '/case-study/funfitland',
       hoverHint: 'Click to see how I design inclusive VR fitness'
+    },
+    {
+      title: 'The Ordinary: The $11.50 Landing Page',
+      description: 'Following a dark-spots search from the skincare guide to the product page and finding a better place to teach the routine.',
+      image: ordinaryCover,
+      tags: ['Digital Analytics', 'E-commerce', 'UX Research'],
+      type: 'research' as const,
+      link: '/case-study/the-ordinary',
+      hoverHint: 'Read The Ordinary case study',
+      imageFit: 'contain' as const,
+      mediaBackground: '#f6f6f6'
     },
     {
       title: 'NYC Tourism: Discover the Big Apple & Making It Your Home',

@@ -17,6 +17,7 @@ interface CaseStudyHeroProps {
   description: string | ReactNode;
   mediaType: 'video' | 'image';
   mediaSrc: string;
+  mediaAlt?: string;
   mediaPoster?: string;
   videoCaption?: string;
   showVideoCaption?: boolean;
@@ -33,6 +34,7 @@ export function CaseStudyHero({
   description,
   mediaType,
   mediaSrc,
+  mediaAlt,
   mediaPoster,
   videoCaption,
   showVideoCaption,
@@ -60,6 +62,7 @@ export function CaseStudyHero({
       <MediaBox
         type={mediaType}
         src={mediaSrc}
+        alt={mediaAlt}
         poster={mediaPoster}
         videoCaption={videoCaption}
         showVideoCaption={showVideoCaption}

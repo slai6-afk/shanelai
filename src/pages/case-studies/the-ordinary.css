@@ -1,0 +1,52 @@
+.ordinary-case-study .case-study-hero-section {
+  padding-top: 100px;
+}
+
+.ordinary-case-study .media-box-inner {
+  width: min(100%, 1144px);
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f6f6f6;
+}
+
+.ordinary-case-study .media-box-image {
+  height: clamp(230px, 35vw, 460px);
+  object-fit: contain;
+}
+
+.ordinary-case-study .case-hero-header-block {
+  padding-bottom: 48px;
+}
+
+.ordinary-case-study article section {
+  scroll-margin-top: 120px;
+}
+
+.ordinary-project-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 20px 32px;
+}
+
+.ordinary-prose > p + p {
+  margin-top: 16px;
+}
+
+.ordinary-credit,
+.ordinary-sources {
+  margin-top: 16px;
+  font-size: var(--type-l2);
+  color: var(--ds-text-secondary);
+}
+
+.ordinary-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.ordinary-credit a,
+.ordinary-sources a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}

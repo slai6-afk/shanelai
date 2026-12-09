@@ -29,7 +29,10 @@ jobs:
 
       # GitHub Pages has no server-side SPA fallback; copy index.html so deep links / refresh work.
       - name: SPA fallback for GitHub Pages
-        run: cp dist/index.html dist/404.html
+        run: |
+          cp dist/index.html dist/404.html
+          mkdir -p dist/case-study/the-ordinary
+          cp dist/index.html dist/case-study/the-ordinary/index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5.0.0
