@@ -130,3 +130,82 @@ kbd { font: inherit; font-size: .9em; border: 1px solid var(--rule); padding: .0
 .board-format { display: none; border: 0; padding: 0; margin: .5rem 0 0 1.7rem; min-inline-size: 0; }
 .conditional-controls:has(#try-boards:checked) .board-format { display: block; }
 .board-format legend { font-weight: 700; padding: 0; }
+
+@font-face {
+  font-family: Montserrat;
+  src: url("assets/montserrat-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+}
+:root {
+  --paper: #faf8ef;
+  --cream: #f5f2e6;
+  --ink: #12323b;
+  --muted: #4a5651;
+  --rule: #c9c9b9;
+  --deep: #1d5367;
+  --light: #e7f2f1;
+  --link: #14536a;
+  --teal: #16a6a5;
+  --dark-accent: #006d73;
+  --focus: #005267;
+  --display: Montserrat, var(--sans);
+}
+::selection { background: #b3e7e4; color: var(--ink); }
+.mast { background: var(--cream); }
+h1, h2 { font-family: var(--display); font-weight: 650; letter-spacing: -.038em; }
+h1 { font-size: clamp(2.45rem, 5.1vw, 4.6rem); line-height: 1.06; max-width: 14ch; }
+h2 { font-size: clamp(1.95rem, 3.8vw, 3.1rem); color: var(--deep); }
+h3 { color: var(--deep); }
+a:focus-visible, main:focus-visible, .conditional-controls input:focus-visible { outline-color: var(--focus); }
+.hero { border-block-start: .36rem solid var(--teal); }
+.hero-layout { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: 2rem clamp(1.4rem, 4vw, 3rem); }
+.hero .deck { color: var(--cream); }
+.hero a:focus-visible, .prototype a:focus-visible { outline-color: white; }
+.primary { background: var(--cream); color: var(--ink); }
+.primary:hover { background: #cff2ed; }
+.credits { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem 1.5rem; }
+.credits div { border-color: #7da4b2; }
+.credits dt { color: #cef3ee; }
+.hero-art { margin: 0; }
+.hero-art-panels { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+.hero-art-panels > div { background: var(--cream); color: var(--ink); }
+.hero-art-panels img { aspect-ratio: 297/148; object-fit: cover; }
+.hero-art-panels span { display: block; padding: .65rem .7rem; border-top: 1px solid var(--rule); font-weight: 700; font-size: .9rem; }
+.hero-art figcaption, .hero-art figcaption strong, .prototype figcaption, .prototype figcaption strong { color: var(--cream); }
+.image-link { background: white; }
+.research, .handoff { background: var(--cream); border-color: var(--rule); }
+.route-end { background: #c9ede9; }
+.route-steps > .route-branch { background: var(--light); }
+.support-chart > div { border-color: var(--dark-accent); }
+.support-chart > div:nth-child(2) { padding: .8rem 1rem 1rem; background: var(--deep); color: white; }
+.prototype { border-block-start: .35rem solid var(--teal); }
+.prototype h2, .prototype h3 { color: white; }
+.demo-grid h3 { font-size: clamp(1.1rem, 1.65vw, 1.3rem); }
+.story-figure { max-width: 62rem; margin: 2.1rem auto; }
+.planning-journey, .research-visual { display: grid; list-style: none; padding: 0; margin: 0; gap: .65rem; }
+.planning-journey { counter-reset: journey; }
+.planning-journey li, .research-visual div { padding: .9rem 1rem; border-top: 3px solid var(--rule); }
+.planning-journey li { counter-increment: journey; display: grid; grid-template-columns: 1.65rem minmax(0,1fr); align-content: start; gap: .2rem .5rem; }
+.planning-journey li::before { content: counter(journey); display: grid; place-items: center; height: 1.65rem; border-radius: 50%; background: var(--deep); color: white; font-size: .85rem; font-weight: 700; }
+.planning-journey li.journey-friction { background: var(--light); border-color: var(--teal); }
+.planning-journey li span { grid-column: 2; }
+.planning-journey li span, .research-visual dd { font-size: .9375rem; }
+.research-visual div { background: var(--paper); border-color: var(--deep); }
+.research-visual div:nth-child(2) { border-color: var(--teal); }
+.research-visual dt { font-family: var(--display); font-weight: 700; }
+.research-visual dd { margin: .5rem 0 0; }
+.research-visual dd b { display: block; color: var(--deep); }
+.sensory-pair img { max-height: 30rem; }
+@media (min-width: 47rem) {
+  .planning-journey { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .research-visual { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 46rem) {
+  .hero-layout { grid-template-columns: minmax(0,1fr); }
+  .credits { gap: .55rem .85rem; }
+}
+@media (max-width: 31rem) {
+  .credits { grid-template-columns: 1fr; }
+}

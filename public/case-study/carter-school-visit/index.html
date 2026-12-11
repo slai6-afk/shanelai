@@ -6,6 +6,7 @@
   <title>Planning a School Visit Everyone Can Join | Shanshan Lai</title>
   <meta name="description" content="An accessibility design case study about planning school visits at the Amon Carter Museum of American Art.">
   <link rel="stylesheet" href="style.css">
+  <script src="prototype-playback.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to main content</a>
@@ -26,6 +27,13 @@
         <p class="deck">An accessible school visit request for the Amon Carter Museum of American Art.</p>
         <a class="primary" href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=399-2791">Explore the clickable prototype</a>
       </div>
+      <figure class="hero-art">
+        <div class="hero-art-panels">
+          <div><img src="assets/gallery-illustration.webp" width="297" height="148" alt="Students sit with a gallery teacher in front of a framed landscape."><span>At the museum</span></div>
+          <div><img src="assets/classroom-illustration.webp" width="297" height="148" alt="A Carter educator holds up a framed landscape for students sitting at classroom desks."><span>In your classroom</span></div>
+        </div>
+        <figcaption><strong>Figure 1. Two settings, one school visit request.</strong> Illustrations from the team’s Visit type screen in the final presentation.</figcaption>
+      </figure>
       <dl class="credits">
         <div><dt>Project</dt><dd>Design proposal and clickable prototype</dd></div>
         <div><dt>Team</dt><dd>Shanshan Lai, Esha Navarkar and Zahra Hakani</dd></div>
@@ -37,10 +45,19 @@
   <section id="problem" class="wrap chapter">
     <div class="body">
       <h2>Can my whole class take part?</h2>
-      <p>A teacher planning a museum trip has to decide more than where to go. Which activities will work for the class? Can a student take a quiet break? What should the teacher request before arriving?</p>
-      <p>At the Carter, museum tours and classroom visits had separate request forms. The student group form offered a short list of services and an “Other needs” field, shown alongside the redesign in Figure 1. If a teacher wanted a seated break or access to tactile materials, the form left them to work out what to ask for and whether it was available (Amon Carter Museum of American Art, n.d.-b, n.d.-c).</p>
+      <p>Figure 2 maps the visit from discovery through arrival. A teacher planning a museum trip has to decide more than where to go. Which activities will work for the class? Can a student take a quiet break? What should the teacher request before arriving?</p>
+      <p>At the Carter, museum tours and classroom visits had separate request forms. The student group form offered a short list of services and an “Other needs” field, shown alongside the redesign in Figure 3. If a teacher wanted a seated break or access to tactile materials, the form left them to work out what to ask for and whether it was available (Amon Carter Museum of American Art, n.d.-b, n.d.-c).</p>
       <p><strong>My contribution.</strong> I advocated for asking how the class would participate, putting tactile tools among the choices for the whole class, and bringing the map and quiet-space guidance into the planning flow. I helped align the final prototype with the accessibility annotations. I also tested the skip link, sampled focus order, reviewed headings and labels, and flagged invisible focus in a paused video. Our team carried out the research and audit, designed the unified request, and prepared the final presentation and handoff.</p>
     </div>
+    <figure class="story-figure">
+      <ol class="planning-journey" aria-label="Four stages of an educator’s planning journey">
+        <li><strong>Discover</strong><span>Find School Visits &amp; Tours.</span></li>
+        <li class="journey-friction"><strong>Look for access information</strong><span>Work out what support is available and what to expect.</span></li>
+        <li class="journey-friction"><strong>Request a visit</strong><span>Tell the museum what will help the class participate.</span></li>
+        <li><strong>Visit</strong><span>Arrive with a plan for the class.</span></li>
+      </ol>
+      <figcaption><strong>Figure 2. The educator’s planning journey.</strong> The middle two stages are where our redesign intervenes. Adapted from the team’s final presentation.</figcaption>
+    </figure>
     <figure class="comparison">
       <div class="panel">
         <p class="panel-label">Existing Carter form</p>
@@ -50,7 +67,7 @@
         <p class="panel-label">Proposed access support step</p>
         <a class="image-link" href="assets/support.webp" aria-label="Open the access support detail at full size"><img src="assets/support.webp" alt="The prompt asks what would help the class take part. Teachers can add an optional note, select a support, or do both. The example note asks for a seated break." width="720" height="428"></a>
       </div>
-      <figcaption><strong>Figure 1. From a catch-all field to a planning prompt.</strong> The left panel shows the Carter’s public school-tour request form as captured on December 12, 2026. The prototype crop shows how the project team made room for both a practical description and specific requests.</figcaption>
+      <figcaption><strong>Figure 3. From a catch-all field to a planning prompt.</strong> The left panel shows the Carter’s public school-tour request form as captured on December 12, 2026. The prototype crop shows how the project team made room for both a practical description and specific requests.</figcaption>
     </figure>
   </section>
 
@@ -59,7 +76,17 @@
       <div class="body">
         <h2>Where planning broke down</h2>
         <h3>Desk research showed why participation varies</h3>
-        <p>Our desk research looked at museum access, Universal Design for Learning (UDL), and how visitors find access information. UDL gave us a way to think about reaching the artwork through multiple activities. Research on blind adults’ experiences with visual art showed that preferences vary with the person and the setting, including who shares the experience (Li et al., 2023; Rappolt-Schlichtmann &amp; Daley, 2013). Research on online accessibility information made a separate point for our design: a support has limited value during planning if visitors cannot find or interpret it (Walter et al., 2025).</p>
+        <p>Our desk research looked at museum access, Universal Design for Learning (UDL), and how visitors find access information. Figure 4 connects those findings to the form. UDL gave us a way to think about reaching the artwork through multiple activities. Research on blind adults’ experiences with visual art showed that preferences vary with the person and the setting, including who shares the experience (Li et al., 2023; Rappolt-Schlichtmann &amp; Daley, 2013). Research on online accessibility information made a separate point for our design: a support has limited value during planning if visitors cannot find or interpret it (Walter et al., 2025).</p>
+      </div>
+      <figure class="story-figure research-figure">
+        <dl class="research-visual">
+          <div><dt>Access to engagement</dt><dd>Students with similar disabilities may engage with art in different ways.</dd><dd><b>Design decision</b> Ask teachers what works for their class.</dd></div>
+          <div><dt>Universal Design for Learning</dt><dd>Build in different ways to engage from the start.</dd><dd><b>Design decision</b> Show what every tour includes and offer a choice of activities.</dd></div>
+          <div><dt>Information accessibility</dt><dd>Educators need to find and understand access details before the trip.</dd><dd><b>Design decision</b> Put sensory and support details where teachers plan.</dd></div>
+        </dl>
+        <figcaption><strong>Figure 4. Three research insights shaped the form.</strong> Adapted from the team’s desk-research synthesis in the final presentation.</figcaption>
+      </figure>
+      <div class="body">
         <aside class="scenario" aria-labelledby="scenario-title">
           <h4 id="scenario-title">One way a class could explore a work together</h4>
           <ol>
@@ -78,7 +105,7 @@
   <section id="design" class="wrap chapter">
     <div class="body">
       <h2>One request, three ways to visit</h2>
-      <p>We brought guided museum tours, self-guided museum visits, and classroom visits into the shared request mapped in Figure 2. Figure 3 shows the decision before the form branches. Teachers can compare who leads, where the class meets, and how much control they have over the visit before filling in class details.</p>
+      <p>We brought guided museum tours, self-guided museum visits, and classroom visits into the shared request mapped in Figure 5. Figure 6 shows the decision before the form branches. Teachers can compare who leads, where the class meets, and how much control they have over the visit before filling in class details.</p>
       <p>After a preparation screen, teachers choose a visit type, describe the class, enter details for that visit, and consider access support. They then review and send the request. The final screen explains that the education team will follow up to confirm arrangements (Navarkar et al., 2026b).</p>
     </div>
 
@@ -99,25 +126,25 @@
         <li><strong>Review and send</strong><span>Check and edit answers by section, then send the request.</span></li>
       </ol>
       <div class="route-start route-end"><strong>Request received</strong><span>Follow-up expectations and resources to prepare the class</span></div>
-      <figcaption><strong>Figure 2. One request with three visit paths.</strong> Preparation happens before the five-step form. The same milestones guide all three paths, while visit details and support change with the setting. Diagram by the case-study author, based on the team’s prototype and annotations.</figcaption>
+      <figcaption><strong>Figure 5. One request with three visit paths.</strong> Preparation happens before the five-step form. The same milestones guide all three paths, while visit details and support change with the setting. Diagram by the case-study author, based on the team’s prototype and annotations.</figcaption>
     </figure>
     <figure class="feature">
       <a class="image-link" href="assets/compare.webp" aria-label="Open the visit comparison at full size"><img src="assets/compare.webp" alt="Three visit formats are listed together: a Carter Gallery Teacher leads a guided visit, the educator leads a self-guided visit, or a Carter educator visits the classroom." width="790" height="482" loading="lazy"></a>
-      <figcaption><strong>Figure 3. Compare visits before choosing a path.</strong> The screen explains who leads and where the class meets, and describes pacing for museum visits. Cropped from the team’s comparison-screen annotation, which shows all three options from the prototype.</figcaption>
+      <figcaption><strong>Figure 6. Compare visits before choosing a path.</strong> The screen explains who leads and where the class meets, and describes pacing for museum visits. Cropped from the team’s comparison-screen annotation, which shows all three options from the prototype.</figcaption>
     </figure>
 
     <div class="body">
       <h3>Help teachers prepare and ask only what fits the visit</h3>
-      <p>Before the first question, teachers can check what is already included and which requests require advance notice. Inside the form, the shared class step includes hints for the optional topic and whole-number group size. As shown in Figure 4, a teacher entering a classroom schedule can enter the timing once if the periods match. A teacher leading a self-guided museum visit goes straight from dates and logistics to access support, skipping guided pacing and activity questions.</p>
+      <p>Before the first question, teachers can check what is already included and which requests require advance notice. Inside the form, the shared class step includes hints for the optional topic and whole-number group size. As shown in Figure 7, a teacher entering a classroom schedule can enter the timing once if the periods match. A teacher leading a self-guided museum visit goes straight from dates and logistics to access support, skipping guided pacing and activity questions.</p>
     </div>
     <figure class="comparison evidence-pair">
       <div class="panel"><p class="panel-label">Before you begin</p><a class="image-link" href="assets/prepare.webp" aria-label="Open the visit preparation screen at full size"><img src="assets/prepare.webp" alt="Preparation screen listing the notice periods for museum visits, classroom visits, ASL and other spoken languages." loading="lazy"></a></div>
       <div class="panel"><p class="panel-label">Classroom visit details</p><a class="image-link" href="assets/classroom.webp" aria-label="Open the classroom visit detail at full size"><img src="assets/classroom.webp" alt="The classroom branch asks for the school address, number of class periods and whether all periods follow the same schedule." loading="lazy"></a></div>
-      <figcaption><strong>Figure 4. Shared preparation, then questions for the setting.</strong> The preparation screen surfaces notice periods. The classroom branch asks for scheduling information needed to bring the program to a school. Interface details from the team’s final annotations.</figcaption>
+      <figcaption><strong>Figure 7. Shared preparation, then questions for the setting.</strong> The preparation screen surfaces notice periods. The classroom branch asks for scheduling information needed to bring the program to a school. Interface details from the team’s final annotations.</figcaption>
     </figure>
     <div class="body">
       <h3>Give each support a place in the request</h3>
-      <p>The Carter gave us an inventory of services and gallery conditions. The challenge was deciding which details should become form questions. We described step-free routes and large-print labels as information available to every group, surfaced requests such as American Sign Language (ASL) interpretation with their lead times, and made room conditions available for planning. The ASL option, for example, asks for at least five business days’ notice. Figure 5 shows where each kind of support appears in the request (Amon Carter Museum of American Art, n.d.-a; Navarkar et al., 2026a).</p>
+      <p>The Carter gave us an inventory of services and gallery conditions. The challenge was deciding which details should become form questions. We described step-free routes and large-print labels as information available to every group, surfaced requests such as American Sign Language (ASL) interpretation with their lead times, and made room conditions available for planning. The ASL option, for example, asks for at least five business days’ notice. Figure 8 shows where each kind of support appears in the request (Amon Carter Museum of American Art, n.d.-a; Navarkar et al., 2026a).</p>
     </div>
 
     <figure class="support-figure">
@@ -126,33 +153,37 @@
         <div><dt>Request in advance</dt><dd>ASL interpretation, communication boards, listening devices and tactile kits for selected works.</dd><dd><b>Where it appears</b> Access Support presents request choices and relevant lead times or follow-up options.</dd></div>
         <div><dt>Good to know before arriving</dt><dd>Quiet spaces, seating, lower light and galleries where sound can echo.</dd><dd><b>Where it appears</b> The seating and sensory guidance and linked floor map.</dd></div>
       </dl>
-      <figcaption><strong>Figure 5. Each kind of support has a place.</strong> This chart translates the museum’s inventory into three points in the planning experience. Adapted from the final team presentation and Carter access notes.</figcaption>
+      <figcaption><strong>Figure 8. Each kind of support has a place.</strong> This chart translates the museum’s inventory into three points in the planning experience. Adapted from the final team presentation and Carter access notes.</figcaption>
     </figure>
     <div class="body">
       <h3>Let the class choose to explore art by touch</h3>
-      <p>I pushed to place tactile tools in Tour Experience alongside pacing and activity preferences. Teachers can choose fewer stops with more time or a quicker tour with more stops. As Figure 6 shows, touch is something they can plan for everyone. The class might trace <i>Red Cannas</i> on a raised-line drawing or explore a 3D replica of <i>Diana</i>. Guided tours already include hands-on activities and discussion, and the kits are available for selected artworks (Amon Carter Museum of American Art, n.d.-a, pp. 3–5; Navarkar et al., 2026b).</p>
+      <p>I pushed to place tactile tools in Tour Experience alongside pacing and activity preferences. Teachers can choose fewer stops with more time or a quicker tour with more stops. As Figure 9 shows, touch is something they can plan for everyone. The class might trace <i>Red Cannas</i> on a raised-line drawing or explore a 3D replica of <i>Diana</i>. Guided tours already include hands-on activities and discussion, and the kits are available for selected artworks (Amon Carter Museum of American Art, n.d.-a, pp. 3–5; Navarkar et al., 2026b).</p>
     </div>
-    <figure class="feature narrow-figure">
-      <a class="image-link" href="assets/touch.webp" aria-label="Open the tactile exploration detail at full size"><img src="assets/touch.webp" alt="Tour experience gives teachers hands-on exploration, storytelling and discussion, and drawing and making. The Explore art by touch panel links to artwork kits." width="623" height="332" loading="lazy"></a>
-      <figcaption><strong>Figure 6. A tactile experience is a choice for the whole class.</strong> The guided tour places an explanation of tactile kits and a link to the artwork list directly below the activity preferences. Cropped from the team’s guided-visit annotation.</figcaption>
+    <figure class="comparison evidence-pair">
+      <div class="panel"><p class="panel-label">Set the pace</p><a class="image-link" href="assets/tour-pacing-slide.webp" aria-label="Open the tour pacing detail at full size"><img src="assets/tour-pacing-slide.webp" alt="Pacing choices in Tour Experience: about three stops with more time or about five at a quicker pace." loading="lazy"></a></div>
+      <div class="panel"><p class="panel-label">Choose an activity</p>
+      <a class="image-link" href="assets/touch.webp" aria-label="Open the tactile exploration detail at full size"><img src="assets/touch.webp" alt="Tour experience gives teachers hands-on exploration, storytelling and discussion, and drawing and making. The Explore art by touch panel links to artwork kits." width="623" height="332" loading="lazy"></a></div>
+      <figcaption><strong>Figure 9. A tactile experience is a choice for the whole class.</strong> Teachers choose between about three or five stops and see tactile kits alongside activity choices. Pacing detail from the final presentation and activity detail from the guided-visit annotation.</figcaption>
     </figure>
     <div class="body">
       <h3>Make a quiet break possible to plan</h3>
-      <p>I wanted teachers to find this information while arranging the visit. The Access Support step brings the seating notes, sensory details, and a link to the floor map together. The Carter lists the Library and Auditorium as first-floor quiet spaces with lower lighting. The Library option depends on its hours, and sound can echo in the Atrium and Modern America. The notes describe those conditions in words, and the map in Figure 7 helps teachers locate the rooms (Amon Carter Museum of American Art, n.d.-a, p. 1; Navarkar et al., 2026b).</p>
+      <p>I wanted teachers to find this information while arranging the visit. The Access Support step brings the seating notes, sensory details, and a link to the floor map together. The Carter lists the Library and Auditorium as first-floor quiet spaces with lower lighting. The Library option depends on its hours, and sound can echo in the Atrium and Modern America. The notes describe those conditions in words, and the map in Figure 10 helps teachers locate the rooms (Amon Carter Museum of American Art, n.d.-a, p. 1; Navarkar et al., 2026b).</p>
     </div>
-    <figure class="feature map-figure">
-      <a class="image-link" href="assets/map.webp" aria-label="Open the first-floor map detail at full size"><img src="assets/map.webp" alt="First-floor map detail. The Library is above and to the left of the Atrium on the map, and the Museum Auditorium is next to the Shop." width="555" height="756" loading="lazy"></a>
-      <figcaption><strong>Figure 7. The floor map helps locate spaces named in the sensory guidance.</strong> The prototype links back to Access Support and out to the official map. The project team designed the map screen using the Carter’s floor plan. <a href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=406-2364">View the full map screen in the prototype</a>.</figcaption>
+    <figure class="comparison evidence-pair sensory-pair">
+      <div class="panel"><p class="panel-label">Read the sensory conditions</p><a class="image-link" href="assets/sensory-conditions.webp" aria-label="Open the sensory guidance detail at full size"><img src="assets/sensory-conditions.webp" alt="The guidance names the Auditorium and Library for quiet breaks, describes lower light, and identifies the Atrium and Modern America as spaces where sound echoes." loading="lazy"></a></div>
+      <div class="panel"><p class="panel-label">Locate rooms on the floor plan</p>
+      <a class="image-link" href="assets/map.webp" aria-label="Open the first-floor map detail at full size"><img src="assets/map.webp" alt="First-floor map detail. The Library is above and to the left of the Atrium on the map, and the Museum Auditorium is next to the Shop." width="555" height="756" loading="lazy"></a></div>
+      <figcaption><strong>Figure 10. The floor map helps locate spaces named in the sensory guidance.</strong> The prototype links back to Access Support and out to the official map. The sensory excerpt comes from the team’s access-support annotation. The team designed the map screen using the Carter’s floor plan. <a href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=406-2364">View the full map screen in the prototype</a>.</figcaption>
     </figure>
 
     <div class="body">
       <h3>Let teachers check what they asked for</h3>
-      <p>In Figure 8, the summary groups answers by class, visit, tour experience where applicable, and access support. An Edit link returns to that part of the selected branch with earlier answers ready to change. After submission, the confirmation explains who will follow up about dates and services, and offers resources educators can use right away.</p>
+      <p>In Figure 11, the summary groups answers by class, visit, tour experience where applicable, and access support. An Edit link returns to that part of the selected branch with earlier answers ready to change. After submission, the confirmation explains who will follow up about dates and services, and offers resources educators can use right away.</p>
     </div>
     <figure class="comparison evidence-pair">
       <div class="panel"><p class="panel-label">Review your request</p><a class="image-link" href="assets/review.webp" aria-label="Open the review summary at full size"><img src="assets/review.webp" alt="The review summarizes class, visit details, tour experience and access support, with a named Edit link in each row." loading="lazy"></a></div>
       <div class="panel"><p class="panel-label">Your request is in</p><a class="image-link" href="assets/confirmation.webp" aria-label="Open the confirmation detail at full size"><img src="assets/confirmation.webp" alt="Confirmation explains education team follow-up and links to a sensory guide, communication boards, large-print labels, and arrival information." loading="lazy"></a></div>
-      <figcaption><strong>Figure 8. Review the request, then prepare for the visit.</strong> Teachers get a chance to fix answers before sending and can start preparing while the team reviews the request. Interface details from the team’s final annotations.</figcaption>
+      <figcaption><strong>Figure 11. Review the request, then prepare for the visit.</strong> Teachers get a chance to fix answers before sending and can start preparing while the team reviews the request. Interface details from the team’s final annotations.</figcaption>
     </figure>
   </section>
 
@@ -160,15 +191,15 @@
     <div class="wrap">
       <div class="body">
         <h2>Three moments in the prototype</h2>
-        <p>Figure 9 shows three short clips from the team’s recorded walkthrough. Play them in place or open the full prototype to try the branches yourself.</p>
+        <p>Figure 12 shows three short clips from the team’s recorded walkthrough. The clips play silently when they come into view. Pause or replay them with the player controls, or open the full prototype to try all three branches.</p>
       </div>
       <figure class="demo-figure">
         <div class="demo-grid">
-          <div><h3>Compare visit formats</h3><video controls playsinline preload="none" poster="assets/compare-visit-formats.webp" width="1000" height="752" aria-label="Silent five-second walkthrough of opening the visit comparison"><source src="assets/compare-visit-formats.mp4" type="video/mp4"><track kind="captions" src="assets/compare-visit-formats.vtt" srclang="en" label="English"></video><p>From Visit type, the comparison opens the three choices in one view so a teacher can decide who leads and where the class meets.</p></div>
-          <div><h3>Open the floor map</h3><video controls playsinline preload="none" poster="assets/open-museum-map.webp" width="1000" height="752" aria-label="Silent five-second walkthrough of opening the museum floor map"><source src="assets/open-museum-map.mp4" type="video/mp4"><track kind="captions" src="assets/open-museum-map.vtt" srclang="en" label="English"></video><p>The teacher opens the map straight from seating and mobility guidance, with the form available on return.</p></div>
-          <div><h3>Send and see next steps</h3><video controls playsinline preload="none" poster="assets/send-visit-request.webp" width="1000" height="752" aria-label="Silent five-second walkthrough of sending and opening the request confirmation"><source src="assets/send-visit-request.mp4" type="video/mp4"><track kind="captions" src="assets/send-visit-request.vtt" srclang="en" label="English"></video><p>Sending takes the teacher from review to a receipt with education-team follow-up and links to prepare the class.</p></div>
+          <div><h3>Compare visit formats</h3><video controls muted playsinline preload="none" data-prototype-clip poster="assets/compare-visit-formats.webp" width="1000" height="752" aria-label="Silent five-second walkthrough of opening the visit comparison"><source src="assets/compare-visit-formats.mp4" type="video/mp4"><track kind="captions" src="assets/compare-visit-formats.vtt" srclang="en" label="English"></video><p>From Visit type, the comparison opens the three choices in one view so a teacher can decide who leads and where the class meets.</p></div>
+          <div><h3>Open the floor map</h3><video controls muted playsinline preload="none" data-prototype-clip poster="assets/open-museum-map.webp" width="1000" height="752" aria-label="Silent five-second walkthrough of opening the museum floor map"><source src="assets/open-museum-map.mp4" type="video/mp4"><track kind="captions" src="assets/open-museum-map.vtt" srclang="en" label="English"></video><p>The teacher opens the map straight from seating and mobility guidance, with the form available on return.</p></div>
+          <div><h3>Send and see next steps</h3><video controls muted playsinline preload="none" data-prototype-clip poster="assets/send-visit-request.webp" width="1000" height="752" aria-label="Silent five-second walkthrough of sending and opening the request confirmation"><source src="assets/send-visit-request.mp4" type="video/mp4"><track kind="captions" src="assets/send-visit-request.vtt" srclang="en" label="English"></video><p>Sending takes the teacher from review to a receipt with education-team follow-up and links to prepare the class.</p></div>
         </div>
-        <figcaption><strong>Figure 9. The request in motion.</strong> Three short, silent excerpts from the team’s Figma prototype recording. Each clip has a text description.</figcaption>
+        <figcaption><strong>Figure 12. The request in motion.</strong> Three short, silent excerpts from the team’s Figma prototype recording. Each clip has a text description.</figcaption>
       </figure>
       <a class="primary demo-cta" href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=399-2791">Try the complete school visit prototype</a>
     </div>
@@ -178,11 +209,11 @@
     <div class="wrap">
       <div class="body">
         <h2>The handoff included what happens between screens</h2>
-        <p>Our team delivered a final presentation, a clickable prototype, and accessibility annotations. I helped bring the annotations and the final screens into sync so the implementation team would have the current paths and controls. Figure 10 shows a behavior a screenshot alone cannot demonstrate: when teachers return from the map, the form should retain their answers and put keyboard focus back on the link that opened it (Navarkar et al., 2026a, 2026b).</p>
+        <p>Our team delivered a final presentation, a clickable prototype, and accessibility annotations. I helped bring the annotations and the final screens into sync so the implementation team would have the current paths and controls. Figure 13 shows a behavior a screenshot alone cannot demonstrate: when teachers return from the map, the form should retain their answers and put keyboard focus back on the link that opened it (Navarkar et al., 2026a, 2026b).</p>
       </div>
       <figure class="feature">
         <a class="image-link" href="assets/sensory.webp" aria-label="Open the seating and sensory annotation detail at full size"><img src="assets/sensory.webp" alt="Annotated seating and sensory panel. The map link note says to restore focus to that link and keep form answers on return. A second note specifies separate text for quiet rooms, lower light, and echoes." width="1414" height="619" loading="lazy"></a>
-        <figcaption><strong>Figure 10. The handoff documents focus and form state.</strong> The map-link annotation specifies where keyboard users resume the form. Cropped from the team’s accessibility annotations.</figcaption>
+        <figcaption><strong>Figure 13. The handoff documents focus and form state.</strong> The map-link annotation specifies where keyboard users resume the form. Cropped from the team’s accessibility annotations.</figcaption>
       </figure>
 
       <div class="body">
@@ -192,7 +223,7 @@
       <dl class="annotation-list">
         <div><dt>Orient the teacher on every step</dt><dd>Expose the step heading and the current step in the tracker. Move focus to the next heading after navigation, and use the breadcrumb for page location.</dd></div>
         <div><dt>Group choices and keep hints attached</dt><dd>Use a group label for learning stage and pacing. <kbd>Tab</kbd> enters the group and arrow keys change the radio selection. Help text belongs to the field it explains.</dd></div>
-        <div><dt>Reveal one follow-up at a time</dt><dd>Checking communication boards adds printed and digital choices below the checkbox, as Figure 11 demonstrates. Clearing it removes those choices from the tab order.</dd></div>
+        <div><dt>Reveal one follow-up at a time</dt><dd>Checking communication boards adds printed and digital choices below the checkbox, as Figure 14 demonstrates. Clearing it removes those choices from the tab order.</dd></div>
         <div><dt>Return from a resource to the same place</dt><dd>Closing the map returns focus to its link and keeps form answers. Returning from the tactile artwork list also keeps the class’s pacing and activity choices.</dd></div>
         <div><dt>Fix errors and keep the review editable</dt><dd>Give a text error beside the field, and use section-specific links such as Edit class or Edit support. An edit opens the corresponding step with existing answers filled in.</dd></div>
         <div><dt>Announce the result of sending</dt><dd>On success, focus the confirmation heading and announce the result once. Keep the follow-up and preparation links distinct.</dd></div>
@@ -210,7 +241,7 @@
             </fieldset>
           </div>
         </div>
-        <figcaption><strong>Figure 11. One selection reveals one follow-up.</strong> Interactive demonstration by the case-study author, based on the team’s Listening and materials annotation. Clear the checkbox to remove the format choices from the form and tab order.</figcaption>
+        <figcaption><strong>Figure 14. One selection reveals one follow-up.</strong> Interactive demonstration by the case-study author, based on the team’s Listening and materials annotation. Clear the checkbox to remove the format choices from the form and tab order.</figcaption>
       </figure>
       <div class="body">
         <h3>What I would test next</h3>
