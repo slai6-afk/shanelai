@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planning a School Visit Everyone Can Join | Shanshan Lai</title>
+  <meta name="description" content="An accessibility design case study about planning school visits at the Amon Carter Museum of American Art.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="byline" href="#top">Shanshan Lai</a>
+    <nav aria-label="Case study sections">
+      <a href="#problem">Problem</a><a href="#research">Research</a><a href="#design">Design</a><a href="#handoff">Handoff</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article>
+  <header class="hero">
+    <div class="wrap hero-layout">
+      <div>
+        <h1>Planning a school visit everyone can join</h1>
+        <p class="deck">An accessible school visit request for the Amon Carter Museum of American Art.</p>
+        <a class="primary" href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=399-2791">Explore the clickable prototype</a>
+      </div>
+      <dl class="credits">
+        <div><dt>Project</dt><dd>Design proposal and clickable prototype</dd></div>
+        <div><dt>Team</dt><dd>Shanshan Lai, Esha Navarkar and Zahra Hakani</dd></div>
+        <div><dt>Course</dt><dd>Pratt Institute · INFO 664 Digital Accessibility · Fall 2026</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <section id="problem" class="wrap chapter">
+    <div class="body">
+      <h2>Can my whole class take part?</h2>
+      <p>A teacher planning a museum trip has to decide more than where to go. Which activities will work for the class? Can a student take a quiet break? What should the teacher request before arriving?</p>
+      <p>At the Carter, museum tours and classroom visits had separate request forms. The student group form offered a short list of services and an “Other needs” field, shown alongside the redesign in Figure 1. If a teacher wanted a seated break or access to tactile materials, the form left them to work out what to ask for and whether it was available (Amon Carter Museum of American Art, n.d.-b, n.d.-c).</p>
+      <p><strong>My contribution.</strong> I advocated for asking how the class would participate, putting tactile tools among the choices for the whole class, and bringing the map and quiet-space guidance into the planning flow. I helped align the final prototype with the accessibility annotations. I also tested the skip link, sampled focus order, reviewed headings and labels, and flagged invisible focus in a paused video. Our team carried out the research and audit, designed the unified request, and prepared the final presentation and handoff.</p>
+    </div>
+    <figure class="comparison">
+      <div class="panel">
+        <p class="panel-label">Existing Carter form</p>
+        <a class="image-link" href="assets/existing.webp" aria-label="Open the existing Carter form detail at full size"><img src="assets/existing.webp" alt="The Carter form asks whether the group has any special needs. Choices are Spanish language facilitation, American Sign Language interpretation, assistive listening devices, and Other needs, with a prompt to explain." width="603" height="223"></a>
+      </div>
+      <div class="panel">
+        <p class="panel-label">Proposed access support step</p>
+        <a class="image-link" href="assets/support.webp" aria-label="Open the access support detail at full size"><img src="assets/support.webp" alt="The prompt asks what would help the class take part. Teachers can add an optional note, select a support, or do both. The example note asks for a seated break." width="720" height="428"></a>
+      </div>
+      <figcaption><strong>Figure 1. From a catch-all field to a planning prompt.</strong> The left panel shows the Carter’s public school-tour request form as captured on December 12, 2026. The prototype crop shows how the project team made room for both a practical description and specific requests.</figcaption>
+    </figure>
+  </section>
+
+  <section id="research" class="chapter research">
+    <div class="wrap">
+      <div class="body">
+        <h2>Where planning broke down</h2>
+        <h3>Desk research showed why participation varies</h3>
+        <p>Our desk research looked at museum access, Universal Design for Learning (UDL), and how visitors find access information. UDL gave us a way to think about reaching the artwork through multiple activities. Research on blind adults’ experiences with visual art showed that preferences vary with the person and the setting, including who shares the experience (Li et al., 2023; Rappolt-Schlichtmann &amp; Daley, 2013). Research on online accessibility information made a separate point for our design: a support has limited value during planning if visitors cannot find or interpret it (Walter et al., 2025).</p>
+        <aside class="scenario" aria-labelledby="scenario-title">
+          <h4 id="scenario-title">One way a class could explore a work together</h4>
+          <ol>
+            <li><strong>Before the trip.</strong> A teacher wants students to discuss the same artwork using description, touch, or both. She checks which works have tactile materials.</li>
+            <li><strong>At the artwork.</strong> Students hear a description of the artwork, then take turns tracing a raised-line drawing to explore where details sit. They share what they notice as the group discusses the original.</li>
+          </ol>
+          <p>In the published study, one blind adult described using audio descriptions for an overview and tactile graphics to explore the details of a painting (Li et al., 2023, p. 6, participant P3). This school-visit scenario applies that finding to the Carter’s tactile kit inventory.</p>
+        </aside>
+        <h3>The audit found barriers that keyboard access alone missed</h3>
+        <p>We reviewed selected Web Content Accessibility Guidelines (WCAG) criteria through keyboard navigation, zoom, and visual inspection, then used the World Wide Web Consortium’s cognitive accessibility guidance to walk through the teacher’s task (<i>Carter Museum Audit</i>, 2026; World Wide Web Consortium, 2021, 2024). A skip link and readable content at 200–300% zoom helped people reach the form. Focus disappeared inside the embedded video and jumped around the time inputs. Those observations made visible focus and predictable return paths part of our handoff.</p>
+        <p>The task walkthrough showed a different kind of friction. Educators had to remember what to ask for and switch between forms that posed similar questions differently. Some contact and number fields let malformed entries pass without a warning during the review. That led us to reuse common questions across visit types, put hints next to their fields, and show relevant supports where teachers could act on them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="design" class="wrap chapter">
+    <div class="body">
+      <h2>One request, three ways to visit</h2>
+      <p>We brought guided museum tours, self-guided museum visits, and classroom visits into a shared request. Figure 2 shows the decision before the form branches. Teachers can compare who leads, where the class meets, and how much control they have over the visit before filling in class details.</p>
+      <p>After a preparation screen, teachers choose a visit type, describe the class, enter details for that visit, and consider access support. They then review and send the request. The final screen explains that the education team will follow up to confirm arrangements (Navarkar et al., 2026b).</p>
+    </div>
+    <figure class="feature">
+      <a class="image-link" href="assets/compare.webp" aria-label="Open the visit comparison at full size"><img src="assets/compare.webp" alt="Three visit formats are listed together: a Carter Gallery Teacher leads a guided visit, the educator leads a self-guided visit, or a Carter educator visits the classroom." width="790" height="482" loading="lazy"></a>
+      <figcaption><strong>Figure 2. Compare visits before choosing a path.</strong> The screen explains who leads and where the class meets, and describes pacing for museum visits. Cropped from the team’s comparison-screen annotation, which shows all three options from the prototype.</figcaption>
+    </figure>
+    <div class="body">
+      <h3>Give each support a place in the request</h3>
+      <p>The Carter gave us an inventory of services and gallery conditions. The challenge was deciding which details should become form questions. We described step-free routes and large-print labels as information available to every group, surfaced requests such as American Sign Language (ASL) interpretation with their lead times, and made room conditions available for planning. The ASL option, for example, asks for at least five business days’ notice. A teacher could see what was already in place and spend time on the decisions that required a response (Amon Carter Museum of American Art, n.d.-a; Navarkar et al., 2026a).</p>
+      <h3>Let the class choose to explore art by touch</h3>
+      <p>I pushed to place tactile tools in Tour Experience alongside pacing and activity preferences. Teachers can choose fewer stops with more time or a quicker tour with more stops. As Figure 3 shows, touch is something they can plan for everyone. The class might trace <i>Red Cannas</i> on a raised-line drawing or explore a 3D replica of <i>Diana</i>. Guided tours already include hands-on activities and discussion, and the kits are available for selected artworks (Amon Carter Museum of American Art, n.d.-a, pp. 3–5; Navarkar et al., 2026b).</p>
+    </div>
+    <figure class="feature narrow-figure">
+      <a class="image-link" href="assets/touch.webp" aria-label="Open the tactile exploration detail at full size"><img src="assets/touch.webp" alt="Tour experience gives teachers hands-on exploration, storytelling and discussion, and drawing and making. The Explore art by touch panel links to artwork kits." width="623" height="332" loading="lazy"></a>
+      <figcaption><strong>Figure 3. A tactile experience is a choice for the whole class.</strong> The guided tour places an explanation of tactile kits and a link to the artwork list directly below the activity preferences. Cropped from the team’s guided-visit annotation.</figcaption>
+    </figure>
+    <div class="body">
+      <h3>Make a quiet break possible to plan</h3>
+      <p>I wanted teachers to find this information while arranging the visit. The Access Support step brings the seating notes, sensory details, and a link to the floor map together. The Carter lists the Library and Auditorium as first-floor quiet spaces with lower lighting. The Library option depends on its hours, and sound can echo in the Atrium and Modern America. The notes describe those conditions in words, and the map in Figure 4 helps teachers locate the rooms (Amon Carter Museum of American Art, n.d.-a, p. 1; Navarkar et al., 2026b).</p>
+    </div>
+    <figure class="feature map-figure">
+      <a class="image-link" href="assets/map.webp" aria-label="Open the first-floor map detail at full size"><img src="assets/map.webp" alt="First-floor map detail. The Library is above and to the left of the Atrium on the map, and the Museum Auditorium is next to the Shop." width="555" height="756" loading="lazy"></a>
+      <figcaption><strong>Figure 4. The floor map helps locate spaces named in the sensory guidance.</strong> The prototype links back to Access Support and out to the official map. The project team designed the map screen using the Carter’s floor plan. <a href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=406-2364">View the full map screen in the prototype</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section id="handoff" class="chapter handoff">
+    <div class="wrap">
+      <div class="body">
+        <h2>The handoff included what happens between screens</h2>
+        <p>Our team delivered a final presentation, a clickable prototype, and accessibility annotations. I helped bring the annotations and the final screens into sync so the implementation team would have the current paths and controls. Figure 5 shows a behavior a screenshot alone cannot demonstrate: when teachers return from the map, the form should retain their answers and put keyboard focus back on the link that opened it (Navarkar et al., 2026a, 2026b).</p>
+      </div>
+      <figure class="feature">
+        <a class="image-link" href="assets/sensory.webp" aria-label="Open the seating and sensory annotation detail at full size"><img src="assets/sensory.webp" alt="Annotated seating and sensory panel. The map link note says to restore focus to that link and keep form answers on return. A second note specifies separate text for quiet rooms, lower light, and echoes." width="1414" height="619" loading="lazy"></a>
+        <figcaption><strong>Figure 5. The handoff documents focus and form state.</strong> The map-link annotation specifies where keyboard users resume the form. Cropped from the team’s accessibility annotations.</figcaption>
+      </figure>
+      <div class="body">
+        <h3>What I would test next</h3>
+        <p>The proposal and handoff closed the course project. The next milestone would be educator feedback on the five-step request and the museum’s assessment of what it could support.</p>
+        <p>I learned that the wording of a request can shape who gets to participate. I would ask educators who plan for disabled students to compare visit formats, arrange a tactile activity, and find a quiet space. I would observe which supports they discover, whether they can distinguish a request from a confirmed arrangement, and whether they can return to their work using a keyboard or at 200% zoom. With Carter staff, I would check how room conditions, kit availability, and lead times would be kept current.</p>
+        <ul class="artifacts">
+          <li><a href="https://www.figma.com/slides/qb7dHtLo6CNlpxaibWUX24">Open the team’s final presentation</a></li>
+          <li><a href="https://www.figma.com/design/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=136-155">Inspect the accessibility annotation board</a></li>
+          <li><a href="https://docs.google.com/presentation/d/16d49UtzOmmHEdVk-pdk5RF1ZMyM2T4_pRerxZBi48pA/edit?usp=sharing">Read the team’s desk research synthesis</a></li>
+          <li><a href="https://docs.google.com/spreadsheets/d/1oMJr0Ecvs3CvmXoS92vMNgpcIYNxS4Ek/edit?usp=sharing">Inspect the criterion-level audit workbook</a></li>
+          <li><a href="https://docs.google.com/document/d/11WMfBktuRcHKCHPqpji1v3vPaHAjaCHlAPpbq1nrY40/edit">Read the team’s accessibility audit summary</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap chapter" id="references">
+    <div class="body">
+      <h2>References</h2>
+      <ul class="references" role="list">
+        <li>Amon Carter Museum of American Art. (n.d.-a). <i>Additional access considerations for Pratt INFO 606</i> [Unpublished project reference].</li>
+        <li>Amon Carter Museum of American Art. (n.d.-b). <a href="https://www.cartermuseum.org/plan-your-visit/educators/carter-classroom"><i>Carter in the classroom</i></a>.</li>
+        <li>Amon Carter Museum of American Art. (n.d.-c). <a href="https://www.cartermuseum.org/plan-your-visit/educators/request-tour-student-groups"><i>Request a tour for student groups</i></a>.</li>
+        <li><a href="https://docs.google.com/document/d/11WMfBktuRcHKCHPqpji1v3vPaHAjaCHlAPpbq1nrY40/edit"><i>Carter Museum audit for schools &amp; educators</i></a>. (2026). [Course project audit summary]. Pratt Institute.</li>
+        <li>Li, F. M., Zhang, L., Bandukda, M., Stangl, A., Shinohara, K., Findlater, L., &amp; Carrington, P. (2023). Understanding visual arts experiences of blind people. In <i>Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems</i> (Article 60, pp. 1–21). Association for Computing Machinery. <a href="https://doi.org/10.1145/3544548.3580941">https://doi.org/10.1145/3544548.3580941</a></li>
+        <li>Navarkar, E., Lai, S., &amp; Hakani, Z. (2026a). <a href="https://www.figma.com/slides/qb7dHtLo6CNlpxaibWUX24"><i>Planning an accessible school visit</i></a> [Figma Slides presentation]. Pratt Institute.</li>
+        <li>Navarkar, E., Lai, S., &amp; Hakani, Z. (2026b). <a href="https://www.figma.com/proto/Jrm6LQOZCbp7ajSDJVZWRC/Prototype?node-id=399-2791"><i>School visit request</i></a> [Interactive prototype]. Pratt Institute.</li>
+        <li>Rappolt-Schlichtmann, G., &amp; Daley, S. G. (2013). Providing access to engagement in learning: The potential of Universal Design for Learning in museum design. <i>Curator: The Museum Journal, 56</i>(3), 307–321. <a href="https://doi.org/10.1111/cura.12030">https://doi.org/10.1111/cura.12030</a></li>
+        <li>Walter, N., Yildiz, Z., &amp; Burtscher, S. (2025). Making online accessibility information accessible: Case of a natural history museum in Germany. In <i>Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility</i> (Article 94, pp. 1–7). Association for Computing Machinery. <a href="https://doi.org/10.1145/3663547.3759689">https://doi.org/10.1145/3663547.3759689</a></li>
+        <li>World Wide Web Consortium. (2021, April 29). <a href="https://www.w3.org/TR/2021/NOTE-coga-usable-20210429/"><i>Making content usable for people with cognitive and learning disabilities</i></a>.</li>
+        <li>World Wide Web Consortium. (2024, December 12). <a href="https://www.w3.org/TR/2024/REC-WCAG22-20241212/"><i>Web Content Accessibility Guidelines (WCAG) 2.2</i></a>.</li>
+      </ul>
+    </div>
+  </section>
+</article>
+</main>
+<footer class="mast"><div class="wrap mast-inner"><span>Shanshan Lai</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
